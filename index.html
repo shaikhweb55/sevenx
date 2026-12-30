@@ -1,18 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P6MK7P5K"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P6MK7P5K"></script>
   <script>
-  gtag('config', 'G-SC5QNMY8SW');
-</script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SC5QNMY8SW');
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SEVENX — Member Access &amp; Quick Registration</title>
+  <title>SEVENX</title>
   <style>
     * {
       box-sizing: border-box;
@@ -22,14 +20,18 @@
       font-family: Arial, sans-serif;
       background-color: #0b0b0c;
       color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
     }
     .header {
       background: #000000;
       border-bottom: 2px solid #facc15;
       padding: 16px 24px;
-      font-size: 22px;
+      font-size: 24px;
       font-weight: bold;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
+      text-align: center;
     }
     .header .gold {
       color: #facc15;
@@ -38,82 +40,47 @@
       color: #ffffff;
     }
     .wrap {
-      max-width: 720px;
-      margin: 48px auto;
-      padding: 0 20px;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 20px;
     }
-    .box {
-      background: #141416;
-      border: 1px solid #facc15;
-      border-radius: 14px;
-      padding: 36px 28px;
-      text-align: center;
-    }
-    .badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: bold;
-      color: #facc15;
-      border: 1px solid #facc15;
-      border-radius: 999px;
-      padding: 5px 14px;
-      margin-bottom: 16px;
-      letter-spacing: 0.04em;
-    }
-    h1 {
-      margin: 0 0 12px;
-      font-size: 28px;
-      color: #ffffff;
-    }
-    p {
-      margin: 0 0 24px;
-      font-size: 16px;
-      color: #cbd5e1;
-      line-height: 1.5;
+    .buttons-box {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
     }
     .btn {
-      display: inline-block;
-      background: #facc15;
-      color: #000000;
+      display: block;
+      width: 100%;
+      text-align: center;
       text-decoration: none;
       font-weight: bold;
-      font-size: 16px;
-      padding: 14px 32px;
-      border-radius: 8px;
-    }
-    .btn:hover {
-      background: #eab308;
-    }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      margin-top: 24px;
-      text-align: left;
-    }
-    .card {
-      background: #141416;
-      border: 1px solid #2d2d32;
+      font-size: 18px;
+      padding: 18px 24px;
       border-radius: 10px;
-      padding: 16px;
+      letter-spacing: 0.03em;
+      transition: transform 0.1s ease, opacity 0.2s ease;
     }
-    .card h3 {
-      margin: 0 0 6px;
-      font-size: 15px;
-      color: #facc15;
+    .btn:active {
+      transform: scale(0.98);
     }
-    .card p {
-      margin: 0;
-      font-size: 13px;
-      color: #cbd5e1;
+    .btn-whatsapp {
+      background: #22c55e;
+      color: #000000;
     }
-    @media (max-width: 640px) {
-      .cards {
-        grid-template-columns: 1fr;
-      }
-      .btn {
-        width: 100%;
-      }
+    .btn-whatsapp:hover {
+      background: #16a34a;
+    }
+    .btn-register {
+      background: #facc15;
+      color: #000000;
+    }
+    .btn-register:hover {
+      background: #eab308;
     }
   </style>
 </head>
@@ -123,63 +90,57 @@
   </div>
 
   <div class="wrap">
-    <div class="box">
-      <div class="badge">SINCE 2018 &bull; DIGITAL SPACE</div>
-      <h1>Member Access &amp; Quick Registration</h1>
-      <p>
-        Create your account and complete your setup through the official registration page below.
-      </p>
-      <a class="btn" href="https://www.7xbat.in/sign-up">REG!STER FOR NEW !D</a>
-    </div>
-
-    <div class="cards">
-      <div class="card">
-        <h3>Fast Setup</h3>
-        <p>Complete your details quickly in a few simple steps.</p>
-      </div>
-      <div class="card">
-        <h3>Direct Access</h3>
-        <p>Open the sign-up page directly using the button above.</p>
-      </div>
-      <div class="card">
-        <h3>Easy Guidance</h3>
-        <p>Clear instructions at every step of your onboarding.</p>
-      </div>
+    <div class="buttons-box">
+      <a class="btn btn-whatsapp" href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Hi%2C%20I%20want%20new%20ID">GET !D ON WHATSAPP</a>
+      <a class="btn btn-register" href="https://www.7xbat.in/sign-up">REGISTER FOR !D</a>
     </div>
   </div>
- <script>
-  document.addEventListener('click', function (e) {
-    var target = e.target.closest('a, button, [role="button"], .btn, .cta');
-    if (!target) return;
 
-    var href = target.getAttribute('href') || '';
-    var text = (target.innerText || '').trim();
-    var textLower = text.toLowerCase();
+  <script>
+    document.addEventListener('click', function (e) {
+      var target = e.target.closest('a, button, [role="button"], .btn, .cta');
+      if (!target) return;
 
-    if (
-      href.indexOf('7xbat') !== -1 ||
-      href.indexOf('sign-up') !== -1 ||
-      textLower.indexOf('register') !== -1 ||
-      textLower.indexOf('reg!ster') !== -1 ||
-      textLower.indexOf('new !d') !== -1 ||
-      textLower.indexOf('sign up') !== -1
-    ) {
+      var href = target.getAttribute('href') || '';
+      var text = (target.innerText || '').trim();
+      var hrefLower = href.toLowerCase();
+      var textLower = text.toLowerCase();
+
+      var eventName = null;
+
+      if (
+        hrefLower.indexOf('wa.me') !== -1 ||
+        hrefLower.indexOf('whatsapp') !== -1 ||
+        textLower.indexOf('whatsapp') !== -1
+      ) {
+        eventName = 'whatsapp_cta_click';
+      } else if (
+        hrefLower.indexOf('7xbat') !== -1 ||
+        hrefLower.indexOf('sign-up') !== -1 ||
+        textLower.indexOf('register') !== -1 ||
+        textLower.indexOf('reg!ster') !== -1 ||
+        textLower.indexOf('!d') !== -1
+      ) {
+        eventName = 'register_cta_click';
+      }
+
+      if (!eventName) return;
+
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({
-        event: 'signup_cta_click',
+        event: eventName,
         link_url: href,
         link_text: text
       });
 
       if (typeof gtag === 'function') {
-        gtag('event', 'signup_cta_click', {
+        gtag('event', eventName, {
           link_url: href,
           link_text: text,
           send_to: 'G-SC5QNMY8SW'
         });
       }
-    }
-  });
-</script>
+    });
+  </script>
 </body>
 </html>
