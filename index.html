@@ -129,7 +129,7 @@
       <p>
         Create your account and complete your setup through the official registration page below.
       </p>
-      <a class="btn" href="https://www.7xbat.in/sign-up">Continue to Sign Up</a>
+      <a class="btn" href="https://www.7xbat.in/sign-up">REG!STER FOR NEW !D</a>
     </div>
 
     <div class="cards">
@@ -149,21 +149,37 @@
   </div>
  <script>
   document.addEventListener('click', function (e) {
-    var link = e.target.closest('a[href*="7xbat.in/sign-up"]');
-    if (link) {
-      if (typeof gtag === 'function') {
-        gtag('event', 'signup_cta_click', {
-          link_url: link.href,
-          link_text: link.innerText.trim()
-        });
-      }
+    var target = e.target.closest('a, button, [role="button"], .btn, .cta');
+    if (!target) return;
+
+    var href = target.getAttribute('href') || '';
+    var text = (target.innerText || '').trim();
+    var textLower = text.toLowerCase();
+
+    if (
+      href.indexOf('7xbat') !== -1 ||
+      href.indexOf('sign-up') !== -1 ||
+      textLower.indexOf('register') !== -1 ||
+      textLower.indexOf('reg!ster') !== -1 ||
+      textLower.indexOf('new !d') !== -1 ||
+      textLower.indexOf('sign up') !== -1
+    ) {
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({
         event: 'signup_cta_click',
-        link_url: link.href
+        link_url: href,
+        link_text: text
       });
+
+      if (typeof gtag === 'function') {
+        gtag('event', 'signup_cta_click', {
+          link_url: href,
+          link_text: text,
+          send_to: 'G-SC5QNMY8SW'
+        });
+      }
     }
   });
-</script> 
+</script>
 </body>
 </html>
